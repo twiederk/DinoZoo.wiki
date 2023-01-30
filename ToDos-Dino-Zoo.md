@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-
+* Dinos should walk around like in [KidsCanCode Tutorial](http://kidscancode.org/godot_recipes/3.x/recipes/godot3_inheritance/)
 
 
 ## Technical
@@ -16,4 +16,6 @@
 
 
 # Ideas
-
+* Create DoR
+* Create DoD
+* Create versions
