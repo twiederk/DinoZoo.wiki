@@ -22,3 +22,6 @@
 * Create versions
 * Understand TileMap and TileSet in Godot 4
   * [How to Use the New TileMap in Godot 4](https://www.youtube.com/watch?v=tQSL2scuqeU)
+* Collision between Fleischfresser and Vegetarier => Vegetarier verliert Lebenspunkt (UF)
+* Klick auf einen Dino => Dino wird geheilt
+* Klick auf einen Dino => Dino bleibt stehen
