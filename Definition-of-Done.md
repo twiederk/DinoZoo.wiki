@@ -1,7 +1,7 @@
 * committed all code to VCS
 * passed Tests: 0
 * squashed to one commit
-* merged into master branch
+* merged into main branch
 * released version from master branch
   * remove -SNAPSHOT from version in project.godot
 * pushed to GitHub
