@@ -14,3 +14,5 @@
 * Dino size should depend on real size
 * Dinos should have different size, speed, weight, etc
 * Animate dinos
+* Export project
+* Create application icon
