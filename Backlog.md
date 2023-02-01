@@ -16,3 +16,6 @@
 * Animate dinos
 * Export project
 * Create application icon
+* Dinos need food
+* Day and night cyclus
+* Dinos need a partner to have children
