@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Allow to draw fence with mouse
+* [DONE] Allow to draw fence with mouse
 
 
 
