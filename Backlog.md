@@ -1,7 +1,17 @@
-* Bilder von Dino Bingo einscannen
-* Dinos wie bei [KidsCanCode Tutorial](http://kidscancode.org/godot_recipes/3.x/recipes/godot3_inheritance/) herumlaufen lassen
-* Dinos mit Hilfe der Maus einzäunen
-* Fleischfresser greifen andere Dinos an
-* Godot 4
-  * [The next big step: Godot 4.0 reaches Beta](https://godotengine.org/article/dev-snapshot-godot-4-0-beta-1/)
-  * [Dev snapshot: Godot 4.0 beta 16](https://godotengine.org/article/dev-snapshot-godot-4-0-beta-16/)
+# User Feedbck
+* Collision between carnivore and herbivore => herbivore loses hit points (UF)
+* click on dino => dino gains hit points (heal) (UF)
+* click on dino => dino stands still (UF)
+
+
+# Features
+* Allow to draw fence with mouse
+* Dino should not move like tilebased game, they should move freely
+* Add tests
+* Understand TileMap and TileSet in Godot 4 (see [How to Use the New TileMap in Godot 4](https://www.youtube.com/watch?v=tQSL2scuqeU))
+* Animate dinos
+* Transparent background of dinos
+* Thing about size of dinos
+* Dino size should depend on real size
+* Add Git to assets
+* Dinos should have different size, speed, weight, etc
