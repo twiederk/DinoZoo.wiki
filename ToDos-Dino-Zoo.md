@@ -1,22 +1,17 @@
 # Requirements
 ## Business
-* [DONE] Dinos should walk around like in [KidsCanCode Tutorial](http://kidscancode.org/godot_recipes/3.x/recipes/godot3_inheritance/)
 
 
 
 ## Technical
-* [DONE] Create DoD
-* [DONE] Create DoR
-* [DONE] Create versions
 
 
 
 # To-Dos
-* DoD
+
 
 
 # Know-How
-* [How to Use the New TileMap in Godot 4](https://www.youtube.com/watch?v=tQSL2scuqeU)
 
 
 
