@@ -6,12 +6,10 @@
 
 # Features
 * Godot 4 Unit Tests
-* Dino should not move like tilebased game, they should move freely
 * Understand TileMap and TileSet in Godot 4 (see [How to Use the New TileMap in Godot 4](https://www.youtube.com/watch?v=tQSL2scuqeU))
 * Transparent background of dinos
 * Thing about size of dinos
 * Dino size should depend on real size
-* Dinos should have different size, speed, weight, etc
 * Animate dinos
 * Export project
 * Create application icon
