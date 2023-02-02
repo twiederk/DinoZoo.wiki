@@ -1,6 +1,7 @@
 # Requirements
 ## Business
-* Move camera with arrow keys
+* [DONE] Move camera with arrow keys
+* [DONE] Add zoom in and out
 * Dino size should depend on real size
 * Add health bar to dinos
 
@@ -11,7 +12,7 @@
 
 
 # To-Dos
-* DoR
+
 
 
 # Know-How
