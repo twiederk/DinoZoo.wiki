@@ -2,7 +2,7 @@
 ## Business
 * Collision between carnivore and herbivore => herbivore loses hit points (UF)
 * Add health bar to dinos
-* Transparent background of dinos
+* [DONE] Transparent background of dinos
 
 
 
