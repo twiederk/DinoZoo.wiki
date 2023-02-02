@@ -19,5 +19,4 @@
 
 
 # Ideas
-* Add health bar to dinos
 
