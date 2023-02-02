@@ -4,8 +4,8 @@
 
 
 ## Technical
-* Dino should not move like tilebased game, they should move freely
-* Dinos should have different size, speed, weight, etc (DinoResource)
+* Dino should move based on velocity (move_and_slide)
+* Dinos should have different speed, texture and collision shape (DinoResource)
 
 
 
