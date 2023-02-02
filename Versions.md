@@ -1,3 +1,8 @@
+# Version 0.3.0 (02.02.2023)
+* Added movement based on velocity.
+* Added DinoResource with speed, texture and collision shape
+
+
 # Version 0.2.0 (01.02.2023)
 * Place and remove fence with mouse
 
