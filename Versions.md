@@ -3,6 +3,13 @@
 * Added shadows to dinos
 
 
+# Version 0.4.0 (02.02.2023)
+* Added camera to scene
+* Added move camera
+* Added zoom in and out
+* Added real propotions to size of dinos
+
+
 # Version 0.3.0 (02.02.2023)
 * Added movement based on velocity.
 * Added DinoResource with speed, texture and collision shape
