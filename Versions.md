@@ -1,3 +1,8 @@
+# Version 0.5.0 (03.02.2023)
+* Added YSort
+* Added shadows to dinos
+
+
 # Version 0.3.0 (02.02.2023)
 * Added movement based on velocity.
 * Added DinoResource with speed, texture and collision shape
