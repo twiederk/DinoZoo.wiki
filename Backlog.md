@@ -4,6 +4,8 @@
 
 
 # Features
+* Collision between carnivore and herbivore => herbivore loses hit points (UF)
+* Add health bar to dinos
 * Godot 4 Unit Tests (see [GUT Godot 4](https://github.com/bitwes/Gut))
 * Understand TileMap and TileSet in Godot 4 (see [How to Use the New TileMap in Godot 4](https://www.youtube.com/watch?v=tQSL2scuqeU))
 * Animate dinos
