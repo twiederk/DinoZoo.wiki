@@ -1,7 +1,9 @@
 # Requirements
 ## Business
-* Collision between carnivore and herbivore => herbivore loses hit points (UF)
-* Add health bar to dinos
+* Add YSort node to sort dinos by depth
+  * Add center property to DinoResource to place sprite properly
+  * Place collision shape on ground of dino (see player in ActionRPG)
+* Add shadow to dinos
 * [DONE] Transparent background of dinos
 
 
