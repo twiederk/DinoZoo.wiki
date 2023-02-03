@@ -1,8 +1,8 @@
 # Requirements
 ## Business
 * Add YSort node to sort dinos by depth
-  * Add center property to DinoResource to place sprite properly
-  * Place collision shape on ground of dino (see player in ActionRPG)
+  * [DONE] Add center property to DinoResource to place sprite properly
+  * [DONE] Place collision shape on ground of dino (see player in ActionRPG)
 * Add shadow to dinos
 * [DONE] Transparent background of dinos
 
