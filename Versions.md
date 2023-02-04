@@ -1,3 +1,7 @@
+# Version 0.6.0 (04.02.2023)
+* Replaced SimpleTileSet with IslandTileSet
+
+
 # Version 0.5.0 (03.02.2023)
 * Added YSort
 * Added shadows to dinos
