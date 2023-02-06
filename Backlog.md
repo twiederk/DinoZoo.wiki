@@ -1,9 +1,12 @@
 # User Feedbck
+* Brontosauruse should move slowly (UF)
 * click on dino => dino gains hit points (heal) (UF)
 * click on dino => dino stands still (UF)
 
 
 # Features
+* Water and coase line should not be overdrawn
+* The rubber is to small (right mouse button)
 * Scale game to proper pixel game size
   * Viewport width/height: 320/180 or 640/360
   * Window Width/Height Override: 1280/720
