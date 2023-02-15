@@ -5,6 +5,7 @@
 
 
 # Features
+* flip sprite according to moving direction
 * Apply PixelArt to images of Brontosaurus and Spinosaurus
 * Images of dinos should be larger, maybe 1m = 5px or skip the real relations at all
 * Should each dino have its own scene which inherit from the Dino scene and script
