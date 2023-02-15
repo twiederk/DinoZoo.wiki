@@ -6,7 +6,7 @@
 
 
 ## Technical
-* Add Hit- and Hurtboxes
+* [DONE] Add Hit- and Hurtboxes
 
 
 
