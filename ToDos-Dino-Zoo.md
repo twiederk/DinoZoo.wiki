@@ -4,6 +4,7 @@
 * [DONE] Scale game to proper pixel game size (3 Pixel = 1 Meter)
 
 
+
 ## Technical
 
 
@@ -21,8 +22,10 @@
 * [Configuring an IDE - Visual Studio Code](https://docs.godotengine.org/en/stable/development/cpp/configuring_an_ide/visual_studio_code.html)
 
 
+
 # Ideas
 * Each level consists of an island and dinos. The dinos are placed in a ways that the player has to draw fences properly to separate the carnivore from the herbivore dinos.
 * Islands can have different height levels
 * The number of fences can be limited
+* Movement of dinos can be influenced by food/plants
 
