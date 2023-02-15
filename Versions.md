@@ -1,3 +1,7 @@
+# Version 0.7.0 (15.02.2023)
+* Added GUT
+
+
 # Version 0.6.0 (04.02.2023)
 * Replaced SimpleTileSet with IslandTileSet
 
