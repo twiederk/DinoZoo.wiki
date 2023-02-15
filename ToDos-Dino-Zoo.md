@@ -1,7 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Brontosaurus should move slowly (UF)
-* [DONE] Scale game to proper pixel game size (3 Pixel = 1 Meter)
 
 
 
@@ -10,7 +8,7 @@
 
 
 # To-Dos
-* DoD
+* exported project to create release artifact
 
 
 # Know-How
