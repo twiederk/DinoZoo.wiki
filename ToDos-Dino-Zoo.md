@@ -6,7 +6,6 @@
 
 
 ## Technical
-* Add costal line
 * Fix drawing of fence
 
 
