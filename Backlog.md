@@ -5,6 +5,8 @@
 
 
 # Features
+* Add Hit- and Hurtboxes
+* Should each dino have its own scene which inherit from the Dino scene and script
 * Apply PixelArt to images of Brontosaurus and Spinosaurus
 * Player losses if dino dies
 * Player wins if time has passed and all dinos are still alive (maybe one day in the game)
