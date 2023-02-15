@@ -1,3 +1,7 @@
+# Version 0.8.0 (15.02.2023)
+* Added scaled down resolution and images
+
+
 # Version 0.7.0 (15.02.2023)
 * Added GUT
 
