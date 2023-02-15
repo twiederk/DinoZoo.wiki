@@ -6,9 +6,9 @@
 
 
 ## Technical
-* Improve drawing of Ankylosaurus
-* First level
-  * create small island with three dinos. 1 carnivore and 2 herbivore. The island has scattered plain tiles.
+* Add costal line
+* Fix drawing of fence
+
 
 
 # To-Dos
