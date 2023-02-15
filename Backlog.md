@@ -20,3 +20,5 @@
 * Dinos need food
 * Day and night cyclus
 * Dinos need a partner to have children
+* Add SFX to dinos (attack, scream)
+* Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
