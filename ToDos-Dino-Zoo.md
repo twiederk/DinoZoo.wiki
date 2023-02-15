@@ -6,7 +6,9 @@
 
 
 ## Technical
-
+* Improve drawing of Ankilosaurus
+* First level
+  * create small island with three dinos. 1 carnivore and 2 herbivore. The island has scattered plain tiles.
 
 
 # To-Dos
@@ -23,4 +25,7 @@
 
 
 # Ideas
+* Each level consists of an island and dinos. The dinos are placed in a ways that the player has to draw fences properly to separate the carnivore from the herbivore dinos.
+* Islands can have different height levels
+* The number of fences can be limited
 
