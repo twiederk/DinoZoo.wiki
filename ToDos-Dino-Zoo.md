@@ -9,6 +9,7 @@
 
 # To-Dos
 * exported project to create release artifact
+* sent Know-How links to OnlineKnowHowList project
 
 
 # Know-How
@@ -22,8 +23,5 @@
 
 
 # Ideas
-* Each level consists of an island and dinos. The dinos are placed in a ways that the player has to draw fences properly to separate the carnivore from the herbivore dinos.
-* Islands can have different height levels
-* The number of fences can be limited
-* Movement of dinos can be influenced by food/plants
+
 
