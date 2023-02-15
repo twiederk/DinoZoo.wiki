@@ -1,12 +1,12 @@
 # Requirements
 ## Business
-* [DONE] Brontosauruse should move slowly (UF)
+* [DONE] Brontosaurus should move slowly (UF)
 * [DONE] Scale game to proper pixel game size
 * 3 Pixel = 1 Meter
 
 
 ## Technical
-* Improve drawing of Ankilosaurus
+* Improve drawing of Ankylosaurus
 * First level
   * create small island with three dinos. 1 carnivore and 2 herbivore. The island has scattered plain tiles.
 
