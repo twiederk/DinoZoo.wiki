@@ -11,8 +11,8 @@
 
 
 # To-Dos
-* exported project to create release artifact
-* sent Know-How links to OnlineKnowHowList project
+* DoD
+
 
 
 # Know-How
@@ -26,5 +26,7 @@
 
 
 # Ideas
+* Remove print from Camera.zoom()
+
 
 
