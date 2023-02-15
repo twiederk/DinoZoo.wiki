@@ -5,6 +5,7 @@
 
 
 # Features
+* Apply PixelArt to images of Brontosaurus and Spinosaurus
 * Player losses if dino dies
 * Player wins if time has passed and all dinos are still alive (maybe one day in the game)
 * Each level consists of an island and dinos. The dinos are placed in a ways that the player has to draw fences properly to separate the carnivore from the herbivore dinos.
