@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Collision between carnivore and herbivore => herbivore loses hit points (UF)
+* [DONE] Collision between carnivore and herbivore => herbivore loses hit points (UF)
 * [DONE] Add health bar to dinos
 
 
