@@ -1,11 +1,8 @@
 # Requirements
 ## Business
-* Brontosauruse should move slowly (UF)
-* 3 Pixel = 1 Meter
+* [DONE] Brontosauruse should move slowly (UF)
 * [DONE] Scale game to proper pixel game size
-  * Viewport width/height: 320/180 or 640/360
-  * Window Width/Height Override: 1280/720
-  * Mode: canvas_item
+* 3 Pixel = 1 Meter
 
 
 ## Technical
