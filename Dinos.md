@@ -6,6 +6,7 @@
 
 | real | game |
 |-----:|-----:|
-| 1m   | 3 pixel |
-| 10m  | 30 pixel |
+| 0.1m | 1 pixel |
+| 1m   | 10 pixel |
+| 10m  | 100 pixel |
 
