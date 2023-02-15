@@ -5,6 +5,12 @@
 
 
 # Features
+* Player losses if dino dies
+* Player wins if time has passed and all dinos are still alive (maybe one day in the game)
+* Each level consists of an island and dinos. The dinos are placed in a ways that the player has to draw fences properly to separate the carnivore from the herbivore dinos.
+* Islands can have different height levels
+* The number of fences can be limited
+* Movement of dinos can be influenced by food/plants
 * Water and coase line should not be overdrawn
 * Create application icon
 * Collision between carnivore and herbivore => herbivore loses hit points (UF)
