@@ -1,12 +1,10 @@
 # Requirements
 ## Business
 * [DONE] Brontosaurus should move slowly (UF)
-* [DONE] Scale game to proper pixel game size
-* 3 Pixel = 1 Meter
+* [DONE] Scale game to proper pixel game size (3 Pixel = 1 Meter)
 
 
 ## Technical
-* Fix drawing of fence
 
 
 
