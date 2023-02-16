@@ -25,3 +25,4 @@
 
 
 # Ideas
+* Fix Debugger(4) warnings
