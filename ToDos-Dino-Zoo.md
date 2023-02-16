@@ -31,6 +31,8 @@
 * Implement change_level
 * Eat all food to complete level
 * Add FoodDetectionZone: food can be plant or flesh
+* Add start menu
+* Display version in lower left corner
 
 
 
