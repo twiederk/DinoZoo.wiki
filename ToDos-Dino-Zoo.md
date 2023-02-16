@@ -1,17 +1,13 @@
 # Requirements
 ## Business
-* [DONE] Collision between carnivore and herbivore => herbivore loses hit points (UF)
-* [DONE] Add health bar to dinos
 
 
 
 ## Technical
-* [DONE] Add Hit- and Hurtboxes
 
 
 
 # To-Dos
-* DoD
 
 
 
@@ -26,6 +22,3 @@
 
 
 # Ideas
-
-
-
