@@ -5,6 +5,12 @@
 
 
 # Features
+* Add 2nd level
+* Implement change_level
+* Eat all food to complete level
+* Add FoodDetectionZone: food can be plant or flesh
+* Add start menu
+* Display version in lower left corner
 * flip sprite according to moving direction
 * Apply PixelArt to images of Brontosaurus and Spinosaurus
 * Images of dinos should be larger, maybe 1m = 5px or skip the real relations at all
@@ -23,3 +29,7 @@
 * Animate dinos
 * Add SFX to dinos (attack, scream)
 * Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
+
+
+* Technical Dept
+* Remove print from Camera.zoom()
