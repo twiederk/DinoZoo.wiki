@@ -27,6 +27,10 @@
 
 # Ideas
 * Remove print from Camera.zoom()
+* Add 2nd level
+* Implement change_level
+* Eat all food to complete level
+* Add FoodDetectionZone: food can be plant or flesh
 
 
 
