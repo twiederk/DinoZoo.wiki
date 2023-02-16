@@ -5,8 +5,6 @@
 
 
 # Features
-* Add 2nd level
-* Implement change_level
 * Eat all food to complete level
 * Add FoodDetectionZone: food can be plant or flesh
 * Add start menu
@@ -14,7 +12,6 @@
 * flip sprite according to moving direction
 * Apply PixelArt to images of Brontosaurus and Spinosaurus
 * Images of dinos should be larger, maybe 1m = 5px or skip the real relations at all
-* Should each dino have its own scene which inherit from the Dino scene and script
 * Player losses if dino dies
 * Player wins if time has passed and all dinos are still alive (maybe one day in the game)
 * Day and night cyclus
@@ -31,5 +28,5 @@
 * Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
 
 
-* Technical Dept
-* Remove print from Camera.zoom()
+# Technical Dept
+*
