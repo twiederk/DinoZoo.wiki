@@ -1,8 +1,3 @@
-* Sprites of dinos are blurry (UF)
-* Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
-* Add FoodDetectionZone: food can be plant or flesh
-
-
 # User Feedback
 * It is fun to divide the dinos (UF)
 * The challenge is missig (UF)
