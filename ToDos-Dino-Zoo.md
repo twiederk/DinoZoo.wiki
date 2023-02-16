@@ -12,8 +12,10 @@
 
 
 # To-Dos
-* check level_changer tutorial
 * create Autoload to contain data required by all scenes (maybe the content of the Level (former Main) script)
+  * add logic to change level in Autoload (Global or Main or ...)
+* Add Next Level button to all levels => GUI as scene
+
 
 
 
