@@ -1,6 +1,7 @@
 # Requirements
 ## Business
-
+* Sprites of dinos are blurry (UF)
+* Add FoodDetectionZone: food can be plant or flesh
 
 
 ## Technical
@@ -8,7 +9,7 @@
 
 
 # To-Dos
-* exported project to create release artifact
+* Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
 
 
 
