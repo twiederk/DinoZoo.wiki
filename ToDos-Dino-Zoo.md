@@ -1,15 +1,22 @@
 # Requirements
 ## Business
 * Sprites of dinos are blurry (UF)
-* Add FoodDetectionZone: food can be plant or flesh
+* The challenge is missig (UF)
+  * The dinos just bounce around (UF)
+  * Movement of dinos can be influenced by food/plants
+    * Add FoodDetectionZone: food can be plant or flesh
+  * flip sprite according to moving direction
+
+
+
 
 
 ## Technical
+* Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
 
 
 
 # To-Dos
-* Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
 
 
 
