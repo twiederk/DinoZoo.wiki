@@ -1,3 +1,8 @@
+# Version 0.10.0 (16.02.2023)
+* Added inherited scenes for each dino
+* Added 2nd level with GUI to switch between levels using the Autoload Global
+
+
 # Version 0.9.0 (16.02.2023)
 * Added higher screen resolution
 * Added HealthBar
