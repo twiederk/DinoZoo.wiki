@@ -1,3 +1,9 @@
+# Version 0.9.0 (16.02.2023)
+* Added higher screen resolution
+* Added HealthBar
+* Added hit- and hurtbox
+
+
 # Version 0.8.0 (15.02.2023)
 * Added scaled down resolution and images
 
