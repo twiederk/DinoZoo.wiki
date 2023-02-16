@@ -12,6 +12,8 @@
 
 
 # To-Dos
+* check level_changer tutorial
+* create Autoload to contain data required by all scenes (maybe the content of the Level (former Main) script)
 
 
 
