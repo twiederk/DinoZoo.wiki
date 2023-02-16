@@ -1,8 +1,12 @@
-# User Feedbck
-* Sprites of dinos are blurry
-* It is fun to divide the dinos
-* The challenge is missig
-  * The dinos just bounce around
+* Sprites of dinos are blurry (UF)
+* Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
+* Add FoodDetectionZone: food can be plant or flesh
+
+
+# User Feedback
+* It is fun to divide the dinos (UF)
+* The challenge is missig (UF)
+  * The dinos just bounce around (UF)
 * click on dino => dino gains hit points (heal) (UF)
 * click on dino => dino stands still (UF)
 * The rubber is to small (right mouse button) (UF)
@@ -11,7 +15,6 @@
 # Features
 * Herbivore should not hurt herivore
 * Eat all food to complete level
-* Add FoodDetectionZone: food can be plant or flesh
 * Add start menu
 * Display version in lower left corner
 * flip sprite according to moving direction
@@ -30,4 +33,3 @@
 * Create application icon
 * Animate dinos
 * Add SFX to dinos (attack, scream)
-* Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
