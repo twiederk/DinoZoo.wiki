@@ -1,10 +1,15 @@
 # User Feedbck
+* Sprites of dinos are blurry
+* It is fun to divide the dinos
+* The challenge is missig
+  * The dinos just bounce around
 * click on dino => dino gains hit points (heal) (UF)
 * click on dino => dino stands still (UF)
 * The rubber is to small (right mouse button) (UF)
 
 
 # Features
+* Herbivore should not hurt herivore
 * Eat all food to complete level
 * Add FoodDetectionZone: food can be plant or flesh
 * Add start menu
