@@ -7,7 +7,7 @@
 
 ## Technical
 * [DONE] Remove print from Camera.zoom()
-* Each dino have its own scene which inherit from the Dino scene and script
+* [DONE] Each dino have its own scene which inherit from the Dino scene and script
 
 
 
