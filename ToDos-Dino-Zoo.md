@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Sprites of dinos are blurry (UF)
+* [DONE] Sprites of dinos are blurry (UF)
 * The challenge is missig (UF)
   * The dinos just bounce around (UF)
   * Movement of dinos can be influenced by food/plants
