@@ -26,7 +26,3 @@
 * Animate dinos
 * Add SFX to dinos (attack, scream)
 * Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
-
-
-# Technical Dept
-*
