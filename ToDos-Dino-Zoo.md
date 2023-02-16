@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Add 2nd level
-* Implement change_level
+* [DONE] Implement change_level
 
 
 
@@ -12,10 +12,7 @@
 
 
 # To-Dos
-* create Autoload to contain data required by all scenes (maybe the content of the Level (former Main) script)
-  * add logic to change level in Autoload (Global or Main or ...)
-* Add Next Level button to all levels => GUI as scene
-
+* DoD
 
 
 
