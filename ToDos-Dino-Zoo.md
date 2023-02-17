@@ -17,9 +17,7 @@
 
 
 # To-Dos
-* Create a DetectionZone using TDD
-* Add FoodDetectionZone to Dino
-* Implement seek_food() using TDD
+* In Level 1 Ankylosaurus should chase plant and eat it
 * Herivore should detect the plants and move to them
 * Carnivore should detect herivore and move to them to attack
 
