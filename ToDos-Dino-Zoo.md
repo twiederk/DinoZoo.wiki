@@ -1,25 +1,17 @@
 # Requirements
 ## Business
 * [DONE] Sprites of dinos are blurry (UF)
-* The challenge is missig (UF)
-  * The dinos just bounce around (UF)
-  * Movement of dinos can be influenced by food/plants
-    * Add FoodDetectionZone: food can be plant or flesh
-  * flip sprite according to moving direction
-
-
+* [DONE] Movement of dinos can be influenced by plants
+* [DONE] flip sprite according to moving direction
 
 
 
 ## Technical
-* Add different states to dinos (IDLE, WANDER, SLEEP, ATTACK, DEFEND)
 
 
 
 # To-Dos
-* In Level 1 Ankylosaurus should chase plant and eat it
-* Herivore should detect the plants and move to them
-* Carnivore should detect herivore and move to them to attack
+
 
 
 # Know-How
@@ -28,3 +20,7 @@
 
 # Ideas
 * Fix Debugger(4) warnings
+* The challenge is missig (UF)
+  * The dinos just bounce around (UF)
+* Add different states to dinos (WANDER, SLEEP, ATTACK, DEFEND)
+* Carnivore should detect herivore and move to them to attack
