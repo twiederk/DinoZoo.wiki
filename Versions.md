@@ -1,3 +1,9 @@
+# Version 0.11.0 (16.02.2023)
+* Fixed blurry dino sprites
+* Created Plant
+* Added DinoState.CHASE to chase plant
+
+
 # Version 0.10.0 (16.02.2023)
 * Added inherited scenes for each dino
 * Added 2nd level with GUI to switch between levels using the Autoload Global
