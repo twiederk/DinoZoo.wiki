@@ -17,8 +17,6 @@
 
 
 # To-Dos
-* Copy plants out of IslandTileset
-* Use the plants as entitiy
 * Herivore should detect the plants and move to them
 * Carnivore should detect herivore and move to them to attack
 
