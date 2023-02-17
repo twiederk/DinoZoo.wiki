@@ -3,7 +3,7 @@
 |------:|:-----|
 |      1|World |
 |      2|Plant |
-|      3|Hurtbox |
+|      3|Hitbox |
 
 # Scenes
 
