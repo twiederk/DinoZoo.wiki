@@ -17,6 +17,9 @@
 
 
 # To-Dos
+* Create a DetectionZone using TDD
+* Add FoodDetectionZone to Dino
+* Implement seek_food() using TDD
 * Herivore should detect the plants and move to them
 * Carnivore should detect herivore and move to them to attack
 
