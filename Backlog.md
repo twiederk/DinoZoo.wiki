@@ -1,4 +1,7 @@
+
 # User Feedback
+* The challenge is missig (UF)
+  * The dinos just bounce around (UF)
 * It is fun to divide the dinos (UF)
 * click on dino => dino gains hit points (heal) (UF)
 * click on dino => dino stands still (UF)
@@ -6,6 +9,9 @@
 
 
 # Features
+* Fix Debugger(4) warnings
+* Add different states to dinos (WANDER, SLEEP, ATTACK, DEFEND)
+* Carnivore should detect herivore and move to them to attack
 * Herbivore should not hurt herivore
 * Eat all food to complete level
 * Add start menu
