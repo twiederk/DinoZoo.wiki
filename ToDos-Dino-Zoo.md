@@ -1,8 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Sprites of dinos are blurry (UF)
-* [DONE] Movement of dinos can be influenced by plants
-* [DONE] flip sprite according to moving direction
 
 
 
@@ -11,6 +8,7 @@
 
 
 # To-Dos
+* exported project to create release artifact
 
 
 
