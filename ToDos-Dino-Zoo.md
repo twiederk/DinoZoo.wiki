@@ -8,7 +8,6 @@
 
 
 # To-Dos
-* exported project to create release artifact
 
 
 
