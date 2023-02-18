@@ -9,6 +9,10 @@
 
 
 # Features
+* Challenging level
+  * Carnivore eats herbivore
+  * Herbivore eats plants
+  * Player places fence and plants/flesh
 * Fix Debugger(4) warnings
 * Add different states to dinos (WANDER, SLEEP, ATTACK, DEFEND)
 * Carnivore should detect herivore and move to them to attack
