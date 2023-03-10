@@ -9,6 +9,7 @@
 
 
 # Features
+* Update Gut
 * Challenging level
   * Carnivore eats herbivore
   * Herbivore eats plants
